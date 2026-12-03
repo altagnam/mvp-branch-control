@@ -18,7 +18,7 @@ public class VersionService {
 	 * @return A versão da aplicação.
 	 */
 	public String getVersion() {
-		return this.version + "hml";
+		return this.version + "-hml";
 	}
 
 }
