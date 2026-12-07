@@ -1,0 +1,17 @@
+{
+  "name": "mvp-branch-control-release",
+  "private": true,
+  "description": "Ferramentas de versionamento (semantic-release). Nao faz parte do build Java.",
+  "scripts": {
+    "release:hml": "semantic-release -e ./release.config.hml.cjs",
+    "release:prd": "semantic-release -e ./release.config.prd.cjs"
+  },
+  "devDependencies": {
+    "@semantic-release/changelog": "6.0.3",
+    "@semantic-release/commit-analyzer": "13.0.1",
+    "@semantic-release/git": "10.0.1",
+    "@semantic-release/release-notes-generator": "14.1.0",
+    "conventional-changelog-conventionalcommits": "7.0.2",
+    "semantic-release": "23.1.1"
+  }
+}
