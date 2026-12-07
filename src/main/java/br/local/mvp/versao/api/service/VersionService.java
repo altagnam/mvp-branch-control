@@ -3,6 +3,7 @@ package br.local.mvp.versao.api.service;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
+// correcao solicitada pelo cliente
 @Service
 public class VersionService {
 	
